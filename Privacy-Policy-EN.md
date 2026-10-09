@@ -1,71 +1,76 @@
 # Privacy Policy
 
-**Effective Date: March 24, 2026**
+**Effective Date: October 10, 2026**
 
-Welcome to Field Session. This Privacy Policy explains how we collect, use, store, and protect your personal information when you use the Field Session mobile application ("App"). Please read this policy carefully before using the App.
+Welcome to Field Session (the "App"). This Privacy Policy explains how the App handles your personal information. Please read it carefully before using the App.
 
-## 1. Information We Collect
+**In short**: the App has no user accounts and no servers of its own. Your field data stays on your phone. To show addresses and maps, location coordinates are sent to the map providers listed below.
 
-### 1.1 Information You Provide
+## 1. Information We Handle
 
-- **Account Information**: Username or nickname you set up in the App.
-- **Session Content**: Text notes, expense records, and other information you manually input during a field session.
-- **Photos**: Images you capture through the App's camera feature during a field session.
+### 1.1 Information you enter (stored on your device only)
 
-### 1.2 Information Collected Automatically
+- **Profile**: the name, department and employee ID you enter on the Profile page (all optional).
+- **Session content**: customer name, text notes and expense records during a field session.
+- **Photos**: photos you take or pick from your gallery during a session. If the watermark option is on, the time and address are drawn onto the photo.
 
-- **Location Data**: When you start a field session, the App collects your geographic location at a low frequency to build a timeline. Location collection stops immediately when you end the session.
-- **Device Information**: Device model, operating system version, and App version for compatibility and troubleshooting purposes.
-- **Usage Data**: Session start/end times, feature usage frequency, and crash logs to help us improve the App.
+### 1.2 Location
 
-### 1.3 Information We Do NOT Collect
+- Precise location is collected **only after you start a field session**, to build the trip timeline, and **stops as soon as you end the session**.
+- While a session is running, the App keeps recording location even if you switch to another app or lock the screen. During this time a "Field session in progress" notification is always shown.
+- The App does **not** collect location outside a session and does not request "Allow all the time" background location permission.
 
-- We do **not** collect location data outside of active field sessions.
-- We do **not** access your contacts, call logs, messages, or any data unrelated to the App's functionality.
+### 1.3 Information we do not collect
 
-## 2. How We Use Your Information
+- The App contains **no** analytics, advertising or crash-reporting SDKs and does not collect device identifiers or usage data.
+- The App does **not** access your contacts, call logs, messages or any other data unrelated to its features.
 
-We use the collected information to:
+## 2. How Information Is Used
 
-- Provide core functionality: session tracking, timeline generation, note-taking, photo capture, and expense logging.
-- Generate personal reports that you can export.
-- Improve App performance, fix bugs, and enhance user experience.
-- Ensure the security and integrity of the App.
+- To record your field timeline, notes, photos and expenses;
+- To generate exportable PDF reports on your device;
+- To show addresses and maps in the timeline and location details.
 
-## 3. Data Storage and Security
+## 3. Storage and Security
 
-- All session data (notes, photos, location records) is stored **locally on your device** by default.
-- Exported reports are generated locally and shared only at your discretion.
-- We employ industry-standard security measures including encryption to protect any data transmitted or stored.
-- We do not sell, rent, or share your personal data with third parties for marketing purposes.
+- All of the data above is stored **in the App's local storage on your phone**. We have no servers and cannot access your data.
+- Local data is not additionally encrypted; it is protected by the operating system's app sandbox and your screen lock. Uninstalling the App or deleting a session in the App removes the corresponding data.
+- Network requests to map providers are encrypted with HTTPS.
 
-## 4. Data Sharing
+## 4. Third-Party Services (coordinates are sent to these providers)
 
-We may share your information only in the following circumstances:
+To turn coordinates into addresses and display maps, the App sends **the latitude and longitude of location points** (map services also receive the IDs of the map tiles being viewed) and your device's IP address to the providers below. We do not send your name, employee ID, notes, photos or any other information.
 
-- **With your consent**: When you explicitly choose to export or share reports.
-- **Legal requirements**: When required by applicable laws, regulations, or legal proceedings.
-- **Service providers**: With trusted partners who assist in App operation (e.g., crash analytics), bound by strict confidentiality agreements.
+| Provider | Purpose | Privacy policy |
+|------|------|------|
+| Google (Android system geocoding, Google Maps) | Coordinates to address; maps outside mainland China | https://policies.google.com/privacy |
+| Apple (iOS system geocoding, Apple Maps) | Coordinates to address and maps on iOS devices | https://www.apple.com/legal/privacy/ |
+| AutoNavi (Amap) | Maps in mainland China | https://cache.amap.com/h5/h5/publish/238/index.html |
+| MapTiler | Maps outside China when the device cannot use Google Maps | https://www.maptiler.com/privacy-policy/ |
+| OpenStreetMap, CARTO, OpenTopoMap | Alternative map layers | https://osmfoundation.org/wiki/Privacy_Policy , https://carto.com/privacy , https://opentopomap.org/about |
 
-## 5. Your Rights
+When you tap "Open in maps", the coordinates are handed to the map app on your phone, which then handles them under its own policy.
 
-You have the right to:
+## 5. Sharing
 
-- **Access** your personal data stored in the App.
-- **Delete** your session data, notes, photos, and records at any time.
-- **Export** your data in standard formats.
-- **Withdraw consent** for location access through your device's system settings.
+- **When you choose to share**: after exporting a PDF report, you choose where to send it (for example email or a messaging app), and the recipients can see the report.
+- **Legal requirements**: the App does not hold your data and cannot provide it to anyone; the providers in Section 4 may process the information they receive under the laws that apply to them.
+- We do **not** sell or rent your personal information.
 
-## 6. Children's Privacy
+## 6. Your Rights
 
-The App is not intended for use by children under 14 years of age. We do not knowingly collect personal information from children under 14.
+- **View and export**: view all sessions in the App and export them as PDF.
+- **Delete**: delete a session (including its photos) in History, or uninstall the App to remove all data.
+- **Withdraw permission**: turn off location, camera or notification permissions in system settings; notes and photos still work without location.
 
-## 7. Changes to This Policy
+## 7. Children
 
-We may update this Privacy Policy from time to time. We will notify you of significant changes through the App or other appropriate means. Continued use of the App after changes take effect constitutes acceptance of the updated policy.
+The App is intended for working professionals who need field records. It is not directed at children under 14, and we do not knowingly process their personal information.
 
-## 8. Contact Us
+## 8. Changes
 
-If you have any questions or concerns about this Privacy Policy, please contact us at:
+When this policy changes we will update the effective date above, and significant changes will be announced in the App.
 
-**Email**: haunew@hotmail.com
+## 9. Contact
+
+If you have any questions about this policy, contact: **haunew@hotmail.com**
