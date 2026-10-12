@@ -5,8 +5,8 @@
 ---
 
 **Privacy Policy / 隐私政策**
-- [English](Privacy-Policy-EN)
-- [中文](Privacy-Policy-ZH)
+- Android: [English](Privacy-Policy-Android-EN) · [中文](Privacy-Policy-Android-ZH)
+- iOS: [English](Privacy-Policy-iOS-EN) · [中文](Privacy-Policy-iOS-ZH)
 
 **User Agreement / 用户协议**
 - [English](User-Agreement-EN)

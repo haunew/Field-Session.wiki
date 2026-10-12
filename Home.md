@@ -35,7 +35,8 @@ releases/android/
 
 ## Legal / 法律协议
 
-- [Privacy Policy (English)](Privacy-Policy-EN) · [隐私政策（中文）](Privacy-Policy-ZH)
+- Privacy Policy · Android: [English](Privacy-Policy-Android-EN) · [中文](Privacy-Policy-Android-ZH)
+- Privacy Policy · iOS: [English](Privacy-Policy-iOS-EN) · [中文](Privacy-Policy-iOS-ZH)
 - [User Agreement (English)](User-Agreement-EN) · [用户协议（中文）](User-Agreement-ZH)
 
 ## Contact / 联系方式
