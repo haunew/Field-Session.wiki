@@ -1,17 +1,16 @@
 # Field Session Privacy Policy · iOS
 
-**Effective Date: October 12, 2026**
+**Effective Date: November 14, 2026**
 
-This policy applies to the iOS version distributed on the App Store. For Android, see [Privacy Policy · Android](https://github.com/haunew/Field-Session/wiki/Privacy-Policy-Android-EN). 中文版：[隐私政策 · iOS 版](https://github.com/haunew/Field-Session/wiki/Privacy-Policy-iOS-ZH).
+This policy applies to the iPhone and iPad versions distributed on the App Store. For Android, see [Privacy Policy · Android](https://github.com/haunew/Field-Session/wiki/Privacy-Policy-Android-EN). 中文版：[隐私政策 · iOS 版](https://github.com/haunew/Field-Session/wiki/Privacy-Policy-iOS-ZH).
 
 ## Key Points
 
-- **A personal tool, not an enterprise app**: Field Session (the "App") is a field-work logging tool for your own personal use. It is not employee management, attendance or location-monitoring software deployed by a company or organization. The App has no admin console, so your employer, your colleagues and we cannot see your location or records through the App. You decide whether to record, what to record and whom to share it with.
-- **Recorded on your device, never uploaded**: your field records (location trail, notes, photos, expenses, profile) are stored only on this iPhone. The App has no accounts and no servers, and never uploads, syncs or backs up these records to any server of ours.
-- **Network is used only for addresses and maps**: the App uses Apple's system services to look up addresses and show maps (see Section 5) and does not otherwise connect to the internet. Without a network connection, location recording continues; addresses and maps are simply not shown until you are back online.
-- **No tracking, no ads**: the App contains no analytics, advertising or crash-reporting SDKs, does not collect device identifiers and does not track you across apps.
+- You start and end each session and decide whether to share a report. The app does not require an account.
+- The app stores complete field records, notes, photos, expenses and local profile details on your device. It does not sync them to servers we operate.
+- System location, address lookup, maps and fallback location may use the network. See Section 5. The app does not use personal field records for advertising or cross-app tracking.
 
-## 1. Information the App Handles (all stored on your device only)
+## 1. Information the App Handles
 
 ### 1.1 Information you enter
 
@@ -47,26 +46,26 @@ The App does **not** request "Always" location, contacts, calendars, microphone,
 
 ## 4. Storage, Retention and Deletion
 
-- All records are kept in **the App's private storage on your iPhone**. Other apps cannot read them and we cannot access them.
-- Local data is protected by the iOS app sandbox and Data Protection (encrypted while the device is locked). If you use iCloud or computer backups, iOS may include the App's data in your own device backup, which is controlled by your Apple Account and not accessible to us.
-- Data is kept until you delete it: delete a session (including its photos) in History, or delete the App to remove everything.
+- Local records are protected by app isolation and your device security settings. System or computer backups and device transfers depend on your settings and provider.
+- Records remain until you delete them. Delete a session and its in-app photo copies in History, or delete the app to remove its data from this device. Manage exported reports, library originals, shared copies and system backups separately.
 
 ## 5. Network Access and Third-Party Services
 
-The App connects to the internet only in the cases below. It sends **only the latitude and longitude of location points** (maps also receive the area being viewed), plus information inherent to any network request such as your IP address. It **never** sends your name, employee ID, notes, photos, expenses or your full trail.
+System location, address lookup, map display and PDF map generation may involve requests containing coordinates, map areas or tile IDs and network information such as your IP address. The app does not upload complete field records to these services.
 
 | When | Provider | What is sent | Privacy policy |
 | --- | --- | --- | --- |
 | Turning coordinates into an address | Apple (iOS system geocoding) | Coordinates of one point | https://www.apple.com/legal/privacy/ |
-| Location detail map | Apple Maps (in mainland China, map data comes from Apple's local map partner) | Map area | https://www.apple.com/legal/privacy/ |
+| Map display or PDF maps | Apple Maps (in mainland China, map data comes from Apple's local map partner) | Map area | https://www.apple.com/legal/privacy/ |
+| One-shot coordinate fallback after system location fails in mainland China | Amap Location SDK (NO-IDFA build; no reverse geocode) | Device/network signals the SDK needs for that fix; only the resulting coordinates are stored on device | https://cache.amap.com/h5/h5/publish/238/index.html |
 | Viewing this privacy policy | GitHub | Page request | https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement |
 
-When you tap "Open in maps", the coordinates are handed to Apple Maps, which then handles them under Apple's policy.
+The App prefers system location and only tries Amap after that fails. If Amap also fails, no fake point is written and the trail shows a gap. When you tap "Open in maps", the coordinates are handed to Apple Maps, which then handles them under Apple's policy.
 
 ## 6. Sharing
 
 - **When you choose to share**: after exporting a PDF or sharing a photo, you choose where to send it (for example email, a messaging app or AirDrop), and the recipients can see what you shared.
-- We **do not hold** your data, so we cannot and will not provide it to anyone, including your employer. We do **not** sell or rent your personal information.
+- We do not sell or rent personal information. Your chosen recipients and services handle files you export or share under their own terms.
 
 ## 7. Your Rights
 
@@ -74,7 +73,7 @@ When you tap "Open in maps", the coordinates are handed to Apple Maps, which the
 - **Delete**: delete sessions in History, or delete the App to remove all data.
 - **Withdraw permission**: turn off location, camera, photos or notification access in Settings → Field Session.
 
-Because we do not hold your data, viewing, correcting and deleting it all happens directly on your iPhone; there is nothing to request from us.
+You can manage local records on your device. For privacy questions, contact us using the email in Section 10.
 
 ## 8. Children
 

@@ -1,17 +1,16 @@
 # Field Session Privacy Policy · Android
 
-**Effective Date: October 12, 2026**
+**Effective Date: November 14, 2026**
 
-This policy applies to the Android version distributed on Google Play. For iOS, see [Privacy Policy · iOS](https://github.com/haunew/Field-Session/wiki/Privacy-Policy-iOS-EN). 中文版：[隐私政策 · Android 版](https://github.com/haunew/Field-Session/wiki/Privacy-Policy-Android-ZH).
+This policy applies to the Android phone and tablet versions distributed on Google Play. For iOS, see [Privacy Policy · iOS](https://github.com/haunew/Field-Session/wiki/Privacy-Policy-iOS-EN). 中文版：[隐私政策 · Android 版](https://github.com/haunew/Field-Session/wiki/Privacy-Policy-Android-ZH).
 
 ## Key Points
 
-- **A personal tool, not an enterprise app**: Field Session (the "App") is a field-work logging tool for your own personal use. It is not employee management, attendance or location-monitoring software deployed by a company or organization. The App has no admin console, so your employer, your colleagues and we cannot see your location or records through the App. You decide whether to record, what to record and whom to share it with.
-- **Recorded on your device, never uploaded**: your field records (location trail, notes, photos, expenses, profile) are stored only on this phone. The App has no accounts and no servers, and never uploads, syncs or backs up these records to any cloud.
-- **Network is used only for addresses and maps**: apart from the cases listed in Section 5, the App does not connect to the internet. Without a network connection, location recording continues; addresses and maps are simply not shown until you are back online.
-- **No tracking, no ads**: the App contains no analytics, advertising or crash-reporting SDKs and does not collect device identifiers or usage data.
+- You start and end each session and decide whether to share a report. The app does not require an account.
+- The app stores complete field records, notes, photos, expenses and local profile details on your device. It does not sync them to servers we operate.
+- System location, address lookup, maps and fallback location may use the network. See Section 5. The app does not use personal field records for advertising or cross-app tracking.
 
-## 1. Information the App Handles (all stored on your device only)
+## 1. Information the App Handles
 
 ### 1.1 Information you enter
 
@@ -27,7 +26,7 @@ This policy applies to the Android version distributed on Google Play. For iOS, 
 
 ### 1.3 Device status
 
-The "Background recording" page reads battery optimization, battery saver, notification and location settings and the phone manufacturer name, only to point out on your device which settings may interrupt recording. This is neither stored nor sent anywhere.
+The "Background recording" page reads battery optimization, battery saver, notification and location settings and the device manufacturer name, only to point out on your device which settings may interrupt recording. This is neither stored nor sent anywhere.
 
 ## 2. Permissions (Android)
 
@@ -52,28 +51,28 @@ The App does **not** request: "Allow all the time" background location, contacts
 
 ## 4. Storage, Retention and Deletion
 
-- All records are kept in **the App's private storage on your phone**. Other apps cannot read them and we cannot access them.
-- Local data is not additionally encrypted; it is protected by the Android app sandbox and your screen lock.
-- Data is kept until you delete it: delete a session (including its photos) in History, or uninstall the App to remove everything.
+- Local records are protected by app isolation and your device security settings. System or computer backups and device transfers depend on your settings and provider.
+- Records remain until you delete them. Delete a session and its in-app photo copies in History, or delete the app to remove its data from this device. Manage exported reports, library originals, shared copies and system backups separately.
 
 ## 5. Network Access and Third-Party Services
 
-The App connects to the internet only in the cases below. It sends **only the latitude and longitude of location points** (map services also receive the tile IDs of the area being viewed), plus information inherent to any network request such as your IP address. It **never** sends your name, employee ID, notes, photos, expenses or your full trail. All requests use HTTPS.
+System location, address lookup, map display and PDF map generation may involve requests containing coordinates, map areas or tile IDs and network information such as your IP address. The app does not upload complete field records to these services.
 
 | When | Provider | What is sent | Privacy policy |
 | --- | --- | --- | --- |
 | Turning coordinates into an address | Android system geocoding service (usually provided by Google; on some phones sold in China, by the phone maker) | Coordinates of one point | https://policies.google.com/privacy or the phone maker's privacy policy |
-| Location detail map (mainland China) | AutoNavi (Amap) | Map tile IDs | https://cache.amap.com/h5/h5/publish/238/index.html |
-| Location detail map (outside mainland China, device supports Google services) | Google Maps | Map area | https://policies.google.com/privacy |
-| Location detail map (alternative layers, or outside mainland China without Google services) | MapTiler, OpenStreetMap, CARTO, OpenTopoMap | Map tile IDs | https://www.maptiler.com/privacy-policy/ , https://osmfoundation.org/wiki/Privacy_Policy , https://carto.com/privacy , https://opentopomap.org/about |
+| Map display or PDF maps in mainland China | AutoNavi (Amap) | Map tile IDs | https://cache.amap.com/h5/h5/publish/238/index.html |
+| One-shot coordinate fallback after system location fails (mainland China only) | Amap Location SDK (no reverse geocode) | Device/network signals the SDK needs for that fix; only the resulting coordinates are stored on device | https://cache.amap.com/h5/h5/publish/238/index.html |
+| Map display (outside mainland China, device supports Google services) | Google Maps | Map area | https://policies.google.com/privacy |
+| Fallback maps, selected layers or PDF maps outside mainland China | MapTiler, OpenStreetMap, CARTO, OpenTopoMap | Map tile IDs | https://www.maptiler.com/privacy-policy/ , https://osmfoundation.org/wiki/Privacy_Policy , https://carto.com/privacy , https://opentopomap.org/about |
 | Viewing this privacy policy | GitHub | Page request | https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement |
 
-When you tap "Open in maps", the coordinates are handed to the map app you choose on your phone, which then handles them under its own policy.
+The App prefers system location and only tries Amap after that fails in mainland China. If Amap also fails, no fake point is written and the trail shows a gap. When you tap "Open in maps", the coordinates are handed to the map app you choose on your device, which then handles them under its own policy.
 
 ## 6. Sharing
 
 - **When you choose to share**: after exporting a PDF or sharing a photo, you choose where to send it (for example email or a messaging app), and the recipients can see what you shared.
-- We **do not hold** your data, so we cannot and will not provide it to anyone, including your employer. We do **not** sell or rent your personal information.
+- We do not sell or rent personal information. Your chosen recipients and services handle files you export or share under their own terms.
 
 ## 7. Your Rights
 
@@ -81,7 +80,7 @@ When you tap "Open in maps", the coordinates are handed to the map app you choos
 - **Delete**: delete sessions in History, or uninstall the App to remove all data.
 - **Withdraw permission**: turn off location, camera or notification permissions in system settings.
 
-Because we do not hold your data, viewing, correcting and deleting it all happens directly on your phone; there is nothing to request from us.
+You can manage local records on your device. For privacy questions, contact us using the email in Section 10.
 
 ## 8. Children
 
