@@ -1,6 +1,6 @@
 # Field Session Privacy Policy · Android
 
-**Effective Date: November 14, 2026**
+**Effective Date: November 22, 2026**
 
 This policy applies to the Android phone and tablet versions distributed on Google Play. For iOS, see [Privacy Policy · iOS](https://github.com/haunew/Field-Session/wiki/Privacy-Policy-iOS-EN). 中文版：[隐私政策 · Android 版](https://github.com/haunew/Field-Session/wiki/Privacy-Policy-Android-ZH).
 
@@ -36,6 +36,8 @@ The "Background recording" page reads battery optimization, battery saver, notif
 | Foreground service (location) | Keep recording in the background or with the screen locked | Runs only during a session with a persistent notification; stops when you end the session |
 | Notifications | Show "Field session in progress"; alert you if recording stops or no location is received for a long time | Can be turned off in system settings; recording continues |
 | Camera | Take on-site photos | Used only when you tap to take a photo |
+| Physical activity (optional) | During a field session, tell walking, cycling and driving apart so timeline travel modes are more accurate | Requires Google Play services; does not read health data, steps or heart rate; results stay on this device; can be turned off in Settings; sessions can still be recorded and travel modes estimated using other available data if turned off or unavailable |
+| Device motion sensors (no runtime permission) | During a field session, collect 3-second accelerometer and gyroscope summaries to improve travel-mode recognition | Does not declare HIGH_SAMPLING_RATE_SENSORS; does not upload the raw 50 Hz stream; summaries stay in the on-device session table; stops when you end the session; deleted with the session |
 | Boot / app-update broadcast | After a restart or app update, remind you to open the App if a session is still active | Only shows a reminder; never starts location in the background |
 | Wake lock | Keep recording with the screen locked | Only during a session |
 | Network | Address lookup and maps (see Section 5) | — |
@@ -45,6 +47,7 @@ The App does **not** request: "Allow all the time" background location, contacts
 ## 3. How Information Is Used
 
 - To record your field timeline, notes, photos and expenses;
+- To estimate travel modes on your device. The app uses system activity types only during a field session with your permission and deletes the associated activity data when you delete the session.
 - To generate exportable PDF reports on your device;
 - To show addresses and maps in the timeline and location details;
 - To alert you when recording is interrupted.
@@ -78,7 +81,7 @@ The App prefers system location and only tries Amap after that fails in mainland
 
 - **View and export**: view all sessions in the App and export them as PDF.
 - **Delete**: delete sessions in History, or uninstall the App to remove all data.
-- **Withdraw permission**: turn off location, camera or notification permissions in system settings.
+- **Withdraw permission**: turn off location, camera, notification, or physical activity permissions in system settings.
 
 You can manage local records on your device. For privacy questions, contact us using the email in Section 10.
 

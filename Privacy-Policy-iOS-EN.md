@@ -1,6 +1,6 @@
 # Field Session Privacy Policy · iOS
 
-**Effective Date: November 14, 2026**
+**Effective Date: November 22, 2026**
 
 This policy applies to the iPhone and iPad versions distributed on the App Store. For Android, see [Privacy Policy · Android](https://github.com/haunew/Field-Session/wiki/Privacy-Policy-Android-EN). 中文版：[隐私政策 · iOS 版](https://github.com/haunew/Field-Session/wiki/Privacy-Policy-iOS-ZH).
 
@@ -33,13 +33,16 @@ This policy applies to the iPhone and iPad versions distributed on the App Store
 | Notifications | Only to remind you to reopen the App if recording stops (for example, if the App was closed) | Can be turned off in Settings; recording continues |
 | Camera | Take on-site photos | Used only when you tap to take a photo |
 | Photos | Pick invoice or receipt images; save photos to your library via the system share sheet | Picking uses the system photo picker, which only shares the images you select |
+| Motion & Fitness (optional) | During a field session, tell walking, cycling and driving apart so timeline travel modes are more accurate | Does not read health data, steps or heart rate; results stay on this device; can be turned off in Settings; sessions can still be recorded and travel modes estimated using other available data if turned off |
+| Device motion sensors (no separate permission prompt) | During a field session, collect 3-second accelerometer and gyroscope summaries to improve travel-mode recognition | Does not upload the raw 50 Hz stream; summaries stay in the on-device session table; stops when you end the session; deleted with the session |
 | Network | Address lookup and maps (see Section 5) | — |
 
-The App does **not** request "Always" location, contacts, calendars, microphone, Bluetooth, local network or health data, does **not** use the advertising identifier (IDFA) and never asks for permission to track you.
+The App does **not** request "Always" location, contacts, calendars, microphone, Bluetooth, local network or HealthKit health data, does **not** use the advertising identifier (IDFA) and never asks for permission to track you.
 
 ## 3. How Information Is Used
 
 - To record your field timeline, notes, photos and expenses;
+- To estimate travel modes on your device. The app uses system activity types only during a field session with your permission and deletes the associated activity data when you delete the session.
 - To generate exportable PDF reports on your device;
 - To show addresses and maps in the timeline and location details;
 - To alert you when recording is interrupted.
@@ -71,7 +74,7 @@ The App prefers system location and only tries Amap after that fails. If Amap al
 
 - **View and export**: view all sessions in the App and export them as PDF.
 - **Delete**: delete sessions in History, or delete the App to remove all data.
-- **Withdraw permission**: turn off location, camera, photos or notification access in Settings → Field Session.
+- **Withdraw permission**: turn off access to location, camera, photos, notifications, or Motion & Fitness in Settings → Field Session.
 
 You can manage local records on your device. For privacy questions, contact us using the email in Section 10.
 
