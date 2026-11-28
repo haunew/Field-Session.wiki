@@ -1,7 +1,5 @@
 # Field Session / 外勤留痕
 
-文案与 [官网](https://haunew.top/field_session/) 保持一致。
-
 ---
 
 ## 中文
@@ -68,7 +66,6 @@ Log client visits and site checks. Review routes, stops and visit details, and s
 
 ## Download / 下载
 
-- [Website / 官网](https://haunew.top/field_session/)
 - [App Store](https://apps.apple.com/app/id6761047434)
 - [Google Play](https://play.google.com/store/apps/details?id=com.fieldsession.good.work)
 

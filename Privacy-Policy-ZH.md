@@ -4,5 +4,3 @@
 
 - [Android](https://github.com/haunew/Field-Session/wiki/Privacy-Policy-Android-ZH)
 - [iOS](https://github.com/haunew/Field-Session/wiki/Privacy-Policy-iOS-ZH)
-
-[官网隐私政策](https://haunew.top/field_session/privacy-policy.html)

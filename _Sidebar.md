@@ -1,7 +1,6 @@
 **Field Session**
 
 - [Home / 首页简介](Home)
-- [Website / 官网](https://haunew.top/field_session/)
 
 ---
 
