@@ -1,6 +1,7 @@
 **Field Session**
 
-- [Home](Home)
+- [Home / 首页简介](Home)
+- [Website / 官网](https://haunew.top/field_session/)
 
 ---
 
@@ -14,4 +15,4 @@
 
 ---
 
-[📦 Android Releases](https://github.com/haunew/Field-Session/tree/main/releases/android)
+[App Store](https://apps.apple.com/app/id6761047434) · [Google Play](https://play.google.com/store/apps/details?id=com.fieldsession.good.work)
