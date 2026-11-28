@@ -14,4 +14,5 @@
 
 ---
 
-[App Store](https://apps.apple.com/app/id6761047434) · [Google Play](https://play.google.com/store/apps/details?id=com.fieldsession.good.work)
+App Store: [中国](https://apps.apple.com/cn/app/id6761047434) · [美国](https://apps.apple.com/us/app/id6761047434)  
+[Google Play](https://play.google.com/store/apps/details?id=com.fieldsession.good.work)
